@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.SmartCityCitizen" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.SortIt" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:statusBarColor">@color/primary_dark</item>
     </style>
     <!-- Colors referenced in theme (add to colors.xml) -->
